@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This logs in with a user token, not a bot, which **is** against Discord ToS, account risk included. Don't share your token.
+
 # GTA-VI-Discord-RPC
  
 Shows "Playing on PlayStation/Xbox — Grand Theft Auto VI" on your Discord profile, console-style, with no console or game required.
@@ -18,8 +21,6 @@ Want Xbox instead? Change `"ps5"` to `"xbox"` in `GTARPC.py`.
 ## Credits
  
 - [hieuxyz-rpc 0.0.3](https://pypi.org/project/hieuxyz-rpc/) which is a part of [hieuxyz-rpc](https://github.com/hieuxyz00/hieuxyz_rpc)
-## Disclaimer
+
  
-> [!CAUTION]
-> This logs in with a user token, not a bot, which **is** against Discord ToS, account risk included. Don't share your token.
 
