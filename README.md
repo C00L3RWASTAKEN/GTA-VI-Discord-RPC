@@ -1,5 +1,6 @@
 > [!CAUTION]
-> This logs in with a user token, not a bot, which **is** against Discord ToS, account risk included. Don't share your token.
+> This logs in with a user token, not a bot, which **is** against Discord ToS, account risk included.
+> Don't share your token.
 
 # GTA-VI-Discord-RPC
  
