@@ -20,4 +20,6 @@ Want Xbox instead? Change `"ps5"` to `"xbox"` in `GTARPC.py`.
 - [hieuxyz-rpc 0.0.3](https://pypi.org/project/hieuxyz-rpc/) which is a part of [hieuxyz-rpc](https://github.com/hieuxyz00/hieuxyz_rpc)
 ## Disclaimer
  
-This logs in with a user token, not a bot which IS against Discord ToS, account risk included. Don't share your token, use an alt if you're worried.
+> [!CAUTION]
+> This logs in with a user token, not a bot, which **is** against Discord ToS, account risk included. Don't share your token.
+
